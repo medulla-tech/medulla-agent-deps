@@ -98,7 +98,7 @@ var/lib/pulse2/clients/win/downloads/libcurl4-8.0.1-1.tar.xz
 var/lib/pulse2/clients/win/downloads/cwrsync_6.2.8_x64_free.zip
 var/lib/pulse2/clients/win/downloads/OpenSSH-Win64.zip
 var/lib/pulse2/clients/win/downloads/LGPO.zip
-var/lib/pulse2/clients/win/downloads/tightvnc-2.8.81-gpl-setup-64bit.msi
+var/lib/pulse2/clients/win/downloads/tightvnc-2.8.90-gpl-setup-64bit.msi
 var/lib/pulse2/clients/win/downloads/syncthing-windows-amd64-v1.23.4.zip
 var/lib/pulse2/clients/win/downloads/GLPI-Agent-1.20-x64.msi
 var/lib/pulse2/clients/win/downloads/UrBackup_Client_2.5.25.exe

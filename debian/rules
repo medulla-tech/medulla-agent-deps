@@ -14,7 +14,7 @@ build:
 		https://agents.medulla-tech.io/3.0/win/downloads/LGPO.zip \
 		https://agents.medulla-tech.io/3.0/win/downloads/OpenSSH-Win64.zip \
 		https://agents.medulla-tech.io/3.0/win/downloads/GLPI-Agent-1.20-x64.msi \
-		https://agents.medulla-tech.io/3.0/win/downloads/tightvnc-2.8.81-gpl-setup-64bit.msi \
+		https://agents.medulla-tech.io/3.0/win/downloads/tightvnc-2.8.90-gpl-setup-64bit.msi \
 		https://agents.medulla-tech.io/3.0/win/downloads/syncthing-windows-amd64-v1.23.4.zip \
 		https://agents.medulla-tech.io/3.0/win/downloads/UrBackup_Client_2.5.25.exe \
 		https://agents.medulla-tech.io/3.0/win/downloads/paexec_1_29.exe \
