@@ -8,7 +8,7 @@ build:
 	# Windows downloads - AMD64
 	mkdir -p var/lib/pulse2/clients/win/downloads/
 	wget --no-check-certificate -P var/lib/pulse2/clients/win/downloads/ \
-		https://agents.medulla-tech.io/3.0/win/downloads/python-3.11.9-amd64.exe \
+		https://agents.medulla-tech.io/3.0/win/downloads/python-3.14.10-amd64.exe \
 		https://agents.medulla-tech.io/3.0/win/downloads/libcurl4-8.0.1-1.tar.xz \
 		https://agents.medulla-tech.io/3.0/win/downloads/cwrsync_6.2.8_x64_free.zip \
 		https://agents.medulla-tech.io/3.0/win/downloads/LGPO.zip \
@@ -28,26 +28,26 @@ build:
 	# Windows Python modules - AMD64
 	mkdir -p var/lib/pulse2/clients/win/downloads/python_modules/
 	wget --no-check-certificate -P var/lib/pulse2/clients/win/downloads/python_modules/ \
-		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/pywin32-306-cp311-cp311-win_amd64.whl \
-		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/netifaces_plus-0.12.4-cp311-cp311-win_amd64.whl \
-		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/pycares-4.3.0-cp311-cp311-win_amd64.whl \
-		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/cffi-1.15.1-cp311-cp311-win_amd64.whl \
-		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/pycurl-7.45.1-cp311-cp311-win_amd64.whl \
-		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/lxml-4.9.2-cp311-cp311-win_amd64.whl \
+		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/pywin32-311-cp314-cp314-win_amd64.whl \
+		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/netifaces_plus-0.12.5-cp314-cp314-win_amd64.whl \
+		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/pycares-4.11.0-cp314-cp314-win_amd64.whl \
+		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/cffi-2.0.0-cp314-cp314-win_amd64.whl \
+		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/pycurl-7.45.7-cp314-cp314-win_amd64.whl \
+		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/lxml-6.0.1-cp314-cp314-win_amd64.whl \
 		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/pycryptodome-3.18.0-cp35-abi3-win_amd64.whl \
 		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/psutil-5.9.5-cp36-abi3-win_amd64.whl \
 		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/PyQt6-6.6.1-cp38-abi3-win_amd64.whl \
-		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/PyQt6_sip-13.6.0-cp311-cp311-win_amd64.whl \
+		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/pyqt6_sip-13.10.2-cp314-cp314-win_amd64.whl \
 		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/PyQt6_Qt6-6.6.1-py3-none-win_amd64.whl \
 		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/PyNaCl-1.5.0-cp36-abi3-win_amd64.whl \
 		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/bcrypt-4.0.1-cp36-abi3-win_amd64.whl \
 		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/cryptography-41.0.2-cp37-abi3-win_amd64.whl \
-		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/charset_normalizer-3.1.0-cp311-cp311-win_amd64.whl \
-		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/pydantic-1.10.7-cp311-cp311-win_amd64.whl \
-		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/PyYAML-6.0.1-cp311-cp311-win_amd64.whl \
-		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/lmdb-1.4.1-cp311-cp311-win_amd64.whl \
-		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/pillow-10.4.0-cp311-cp311-win_amd64.whl \
-		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/websockets-16.0-cp311-cp311-win_amd64.whl
+		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/charset_normalizer-3.4.3-cp314-cp314-win_amd64.whl \
+		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/pydantic-1.10.25-cp314-cp314-win_amd64.whl \
+		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/pyyaml-6.0.3-cp314-cp314-win_amd64.whl \
+		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/lmdb-1.7.5-cp314-cp314-win_amd64.whl \
+		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/pillow-11.3.0-cp314-cp314-win_amd64.whl \
+		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/websockets-16.0-cp314-cp314-win_amd64.whl
 	# Windows Python modules - ARM64
 	wget --no-check-certificate -P var/lib/pulse2/clients/win/downloads/python_modules/ \
 		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/pywin32-311-cp311-cp311-win_arm64.whl \
@@ -105,6 +105,7 @@ build:
 		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/pypiwin32-223-py3-none-any.whl \
 		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/netaddr-0.8.0-py2.py3-none-any.whl \
 		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/wheel-0.42.0-py3-none-any.whl \
+		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/setuptools-84.2.1-py3-none-any.whl \
 		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/aiofiles-25.1.0-py3-none-any.whl
 
 	# Linux Downloads
