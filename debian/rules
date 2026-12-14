@@ -15,98 +15,106 @@ build:
 		https://agents.medulla-tech.io/3.0/win/downloads/OpenSSH-Win64.zip \
 		https://agents.medulla-tech.io/3.0/win/downloads/GLPI-Agent-1.20-x64.msi \
 		https://agents.medulla-tech.io/3.0/win/downloads/tightvnc-2.8.90-gpl-setup-64bit.msi \
-		https://agents.medulla-tech.io/3.0/win/downloads/syncthing-windows-amd64-v1.23.4.zip \
 		https://agents.medulla-tech.io/3.0/win/downloads/UrBackup_Client_2.5.25.exe \
 		https://agents.medulla-tech.io/3.0/win/downloads/paexec_1_29.exe \
 		https://agents.medulla-tech.io/3.0/win/downloads/vim.exe \
 		https://agents.medulla-tech.io/3.0/win/downloads/rustdesk-1.2.3-x86_64.exe
 	# Windows downloads - ARM64
 	wget --no-check-certificate -P var/lib/pulse2/clients/win/downloads/ \
-		https://agents.medulla-tech.io/3.0/win/downloads/python-3.11.9-arm64.exe \
+		https://agents.medulla-tech.io/3.0/win/downloads/python-3.14.10-arm64.exe \
 		https://agents.medulla-tech.io/3.0/win/downloads/curl-8.18.0_5-win64a-mingw.zip
 
 	# Windows Python modules - AMD64
 	mkdir -p var/lib/pulse2/clients/win/downloads/python_modules/
 	wget --no-check-certificate -P var/lib/pulse2/clients/win/downloads/python_modules/ \
-		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/pywin32-311-cp314-cp314-win_amd64.whl \
+		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/pywin32-312-cp314-cp314-win_amd64.whl \
 		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/netifaces_plus-0.12.5-cp314-cp314-win_amd64.whl \
-		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/pycares-4.11.0-cp314-cp314-win_amd64.whl \
-		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/cffi-2.0.0-cp314-cp314-win_amd64.whl \
-		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/pycurl-7.45.7-cp314-cp314-win_amd64.whl \
-		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/lxml-6.0.1-cp314-cp314-win_amd64.whl \
-		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/pycryptodome-3.18.0-cp35-abi3-win_amd64.whl \
-		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/psutil-5.9.5-cp36-abi3-win_amd64.whl \
-		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/PyQt6-6.6.1-cp38-abi3-win_amd64.whl \
-		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/pyqt6_sip-13.10.2-cp314-cp314-win_amd64.whl \
-		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/PyQt6_Qt6-6.6.1-py3-none-win_amd64.whl \
-		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/PyNaCl-1.5.0-cp36-abi3-win_amd64.whl \
-		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/bcrypt-4.0.1-cp36-abi3-win_amd64.whl \
-		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/cryptography-41.0.2-cp37-abi3-win_amd64.whl \
-		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/charset_normalizer-3.4.3-cp314-cp314-win_amd64.whl \
-		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/pydantic-1.10.25-cp314-cp314-win_amd64.whl \
-		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/pyyaml-6.0.3-cp314-cp314-win_amd64.whl \
-		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/lmdb-1.7.5-cp314-cp314-win_amd64.whl \
-		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/pillow-11.3.0-cp314-cp314-win_amd64.whl \
-		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/websockets-16.0-cp314-cp314-win_amd64.whl
+		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/pycares-5.2.1-cp314-cp314-win_amd64.whl \
+		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/cffi-2.1.1-cp314-cp314-win_amd64.whl \
+		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/pycurl-7.49.1-cp314-cp314-win_amd64.whl \
+		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/lxml-6.2.1-cp314-cp314-win_amd64.whl \
+		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/pycryptodome-4.8.0-cp39-abi3-win_amd64.whl \
+		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/psutil-7.2.2-cp37-abi3-win_amd64.whl \
+		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/pyqt6-6.12.1-cp310-abi3-win_amd64.whl \
+		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/pyqt6_sip-13.13.1-cp314-cp314-win_amd64.whl \
+		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/pyqt6_qt6-6.12.1-py3-none-win_amd64.whl \
+		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/pynacl-1.6.2-cp38-abi3-win_amd64.whl \
+		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/bcrypt-5.1.0-cp39-abi3-win_amd64.whl \
+		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/cryptography-51.0.1-cp311-abi3-win_amd64.whl \
+		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/charset_normalizer-3.5.3-cp314-cp314-win_amd64.whl \
+		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/pydantic_core-2.50.5-cp314-cp314-win_amd64.whl \
+		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/pyyaml-6.0.4-cp314-cp314-win_amd64.whl \
+		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/lmdb-3.0.0-cp314-cp314-win_amd64.whl \
+		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/pillow-13.0.0-cp314-cp314-win_amd64.whl \
+		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/websockets-17.4-cp314-cp314-win_amd64.whl
 	# Windows Python modules - ARM64
 	wget --no-check-certificate -P var/lib/pulse2/clients/win/downloads/python_modules/ \
-		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/pywin32-311-cp311-cp311-win_arm64.whl \
-		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/netifaces_plus-0.12.5-cp311-cp311-win_arm64.whl \
-		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/pycares-4.11.0-cp311-cp311-win_arm64.whl \
-		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/cffi-2.0.0-cp311-cp311-win_arm64.whl \
-		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/pycurl-7.45.1-cp311-cp311-win_arm64.whl \
-		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/lxml-6.0.2-cp311-cp311-win_arm64.whl \
-		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/pycryptodome-3.23.0-cp37-abi3-win_arm64.whl \
+		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/pywin32-312-cp314-cp314-win_arm64.whl \
+		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/netifaces_plus-0.12.5-cp314-cp314-win_arm64.whl \
+		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/pycares-5.2.1-cp314-cp314-win_arm64.whl \
+		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/cffi-2.1.1-cp314-cp314-win_arm64.whl \
+		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/pycurl-7.49.1-cp314-cp314-win_arm64.whl \
+		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/lxml-6.2.1-cp314-cp314-win_arm64.whl \
+		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/pycryptodome-4.8.0-cp39-abi3-win_arm64.whl \
 		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/psutil-7.2.2-cp37-abi3-win_arm64.whl \
-		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/pyqt6-6.9.1-cp39-abi3-win_arm64.whl \
-		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/PyQt6_sip-13.9.1-cp311-cp311-win_arm64.whl \
-		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/pyqt6_qt6-6.9.2-py3-none-win_arm64.whl \
+		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/pyqt6-6.12.1-cp310-abi3-win_arm64.whl \
+		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/pyqt6_sip-13.13.1-cp314-cp314-win_arm64.whl \
+		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/pyqt6_qt6-6.12.1-py3-none-win_arm64.whl \
 		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/pynacl-1.6.2-cp38-abi3-win_arm64.whl \
-		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/bcrypt-5.0.0-cp39-abi3-win_arm64.whl \
-		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/cryptography-46.0.3-cp311-abi3-win_arm64.whl \
-		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/charset_normalizer-3.4.4-cp311-cp311-win_arm64.whl \
-		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/pydantic-1.10.7-py3-none-any.whl \
-		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/PyYAML-6.0-cp311-cp311-win_arm64.whl \
-		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/lmdb-1.7.5-cp311-cp311-win_arm64.whl \
-		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/pillow-10.4.0-cp311-cp311-win_arm64.whl \
-		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/websockets-16.0-py3-none-any.whl
+		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/bcrypt-5.1.0-cp39-abi3-win_arm64.whl \
+		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/cryptography-51.0.1-cp311-abi3-win_arm64.whl \
+		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/charset_normalizer-3.5.3-cp314-cp314-win_arm64.whl \
+		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/pydantic_core-2.50.5-cp314-cp314-win_arm64.whl \
+		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/pyyaml-6.0.4-cp314-cp314-win_arm64.whl \
+		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/lmdb-3.0.0-cp314-cp314-win_arm64.whl \
+		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/pillow-13.0.0-cp314-cp314-win_arm64.whl \
+		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/websockets-17.4-py3-none-any.whl
 	# Windows Python modules - noarch (shared AMD64/ARM64)
 	wget --no-check-certificate -P var/lib/pulse2/clients/win/downloads/python_modules/ \
-		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/comtypes-1.1.14-py2.py3-none-any.whl \
-		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/slixmpp-1.8.5.tar.gz \
-		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/aiodns-3.0.0-py3-none-any.whl \
-		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/pyasn1-0.5.0-py2.py3-none-any.whl \
-		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/pyasn1_modules-0.3.0-py2.py3-none-any.whl \
-		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/pycparser-2.21-py2.py3-none-any.whl \
+		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/comtypes-1.5.0-py3-none-any.whl \
+		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/slixmpp-1.18.0.tar.gz \
+		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/aiodns-4.0.4-py3-none-any.whl \
+		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/pyasn1-0.6.5-py3-none-any.whl \
+		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/pyasn1_modules-0.4.2-py3-none-any.whl \
+		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/pycparser-3.12-py3-none-any.whl \
 		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/WMI-1.5.1-py2.py3-none-any.whl \
-		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/croniter-1.3.14-py2.py3-none-any.whl \
-		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/python_dateutil-2.8.2-py2.py3-none-any.whl \
-		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/packaging-24.1-py3-none-any.whl \
-		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/six-1.16.0-py2.py3-none-any.whl \
-		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/sip-6.8.1-py3-none-any.whl \
+		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/croniter-7.0.0-py3-none-any.whl \
+		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/python_dateutil-4.0.0-py3-none-any.whl \
+		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/packaging-26.4-py3-none-any.whl \
+		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/six-1.17.0-py2.py3-none-any.whl \
+		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/sip-6.17.3-py3-none-any.whl \
 		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/ply-3.11-py2.py3-none-any.whl \
 		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/toml-0.10.2-py2.py3-none-any.whl \
-		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/pyparsing-3.0.9-py3-none-any.whl \
-		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/paramiko-3.1.0-py3-none-any.whl \
-		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/ecdsa-0.18.0-py2.py3-none-any.whl \
-		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/syncthing2-2.4.4-py3-none-any.whl \
-		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/requests-2.28.2-py3-none-any.whl \
-		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/certifi-2022.12.7-py3-none-any.whl \
-		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/idna-3.4-py3-none-any.whl \
-		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/urllib3-1.26.15-py2.py3-none-any.whl \
-		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/chardet-5.1.0-py3-none-any.whl \
+		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/pyparsing-3.3.3-py3-none-any.whl \
+		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/paramiko-5.1.0-py3-none-any.whl \
+		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/invoke-3.0.3-py3-none-any.whl \
+		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/ecdsa-0.19.2-py2.py3-none-any.whl \
+		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/requests-2.34.2-py3-none-any.whl \
+		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/certifi-2026.11.20-py3-none-any.whl \
+		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/idna-3.22-py3-none-any.whl \
+		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/urllib3-2.8.0-py3-none-any.whl \
+		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/chardet-7.7.0-py3-none-any.whl \
 		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/pathlib-1.0.1-py3-none-any.whl \
-		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/pytz-2023.3-py2.py3-none-any.whl \
-		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/typing_extensions-4.5.0-py3-none-any.whl \
+		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/pytz-2026.6-py2.py3-none-any.whl \
+		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/typing_extensions-4.16.0-py3-none-any.whl \
 		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/Routes-2.5.1-py2.py3-none-any.whl \
-		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/repoze.lru-0.7-py3-none-any.whl \
-		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/simplejson-3.19.1-py3-none-any.whl \
-		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/WebOb-1.8.7-py2.py3-none-any.whl \
+		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/repoze_lru-0.8-py3-none-any.whl \
+		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/simplejson-4.3.0-py3-none-any.whl \
+		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/webob-1.8.11-py2.py3-none-any.whl \
 		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/pypiwin32-223-py3-none-any.whl \
-		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/netaddr-0.8.0-py2.py3-none-any.whl \
-		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/wheel-0.42.0-py3-none-any.whl \
+		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/netaddr-1.3.0-py3-none-any.whl \
+		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/wheel-0.48.0-py3-none-any.whl \
 		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/setuptools-84.2.1-py3-none-any.whl \
-		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/aiofiles-25.1.0-py3-none-any.whl
+		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/setuptools_rust-1.14.0-py3-none-any.whl \
+		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/setuptools_scm-10.3.4-py3-none-any.whl \
+		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/semantic_version-2.10.0-py2.py3-none-any.whl \
+		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/aiofiles-25.1.0-py3-none-any.whl \
+		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/pydantic-2.14.4-py3-none-any.whl \
+		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/annotated_types-0.8.0-py3-none-any.whl \
+		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/typing_inspection-0.4.5-py3-none-any.whl \
+		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/tzdata-2026.6-py2.py3-none-any.whl \
+		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/vcs_versioning-2.6.0-py3-none-any.whl \
+		https://agents.medulla-tech.io/3.0/win/downloads/python_modules/legacy_cgi-2.6.4-py3-none-any.whl
 
 	# Linux Downloads
 	mkdir -p var/lib/pulse2/clients/lin/downloads/
@@ -117,53 +125,57 @@ build:
 	# MacOS Downloads
 	mkdir -p var/lib/pulse2/clients/mac/downloads/
 	wget --no-check-certificate -P var/lib/pulse2/clients/mac/downloads/ \
-	 https://agents.medulla-tech.io/3.0/mac/downloads/python-3.11.9-macos11.pkg \
+	 https://agents.medulla-tech.io/3.0/mac/downloads/python-3.14.10-macos11.pkg \
 	 https://agents.medulla-tech.io/3.0/mac/downloads/GLPI-Agent-1.20_arm64.pkg
 	# macOS Python modules
 	mkdir -p var/lib/pulse2/clients/mac/downloads/python_modules/
 	wget --no-check-certificate -P var/lib/pulse2/clients/mac/downloads/python_modules/ \
-	 https://agents.medulla-tech.io/3.0/mac/downloads/python_modules/plyvel-1.5.0.tar.gz \
-	 https://agents.medulla-tech.io/3.0/mac/downloads/python_modules/slixmpp-1.8.5.tar.gz
+	 https://agents.medulla-tech.io/3.0/mac/downloads/python_modules/plyvel-1.5.1.tar.gz \
+	 https://agents.medulla-tech.io/3.0/mac/downloads/python_modules/slixmpp-1.18.0.tar.gz
 	# macOS downloads - ARM64 Python wheels (Apple Silicon M1/M2/M3/M4)
 	wget --no-check-certificate -P var/lib/pulse2/clients/mac/downloads/python_modules/ \
 	 https://agents.medulla-tech.io/3.0/mac/downloads/python_modules/aiodns-4.0.4-py3-none-any.whl \
-	 https://agents.medulla-tech.io/3.0/mac/downloads/python_modules/aiofiles-25.1.0-py3-none-any.whl \
-	 https://agents.medulla-tech.io/3.0/mac/downloads/python_modules/certifi-2022.12.7-py3-none-any.whl \
-	 https://agents.medulla-tech.io/3.0/mac/downloads/python_modules/cffi-2.1.1-cp311-cp311-macosx_11_0_arm64.whl \
-	 https://agents.medulla-tech.io/3.0/mac/downloads/python_modules/chardet-5.1.0-py3-none-any.whl \
-	 https://agents.medulla-tech.io/3.0/mac/downloads/python_modules/charset_normalizer-3.5.1-cp312-cp312-macosx_10_13_universal2.whl \
-	 https://agents.medulla-tech.io/3.0/mac/downloads/python_modules/configparser-7.2.0-py3-none-any.whl \
-	 https://agents.medulla-tech.io/3.0/mac/downloads/python_modules/croniter-1.3.14-py2.py3-none-any.whl \
-	 https://agents.medulla-tech.io/3.0/mac/downloads/python_modules/cryptography-50.0.1-cp311-abi3-macosx_11_0_arm64.whl \
-	 https://agents.medulla-tech.io/3.0/mac/downloads/python_modules/distro-1.9.0-py3-none-any.whl \
-	 https://agents.medulla-tech.io/3.0/mac/downloads/python_modules/ecdsa-0.18.0-py2.py3-none-any.whl \
-	 https://agents.medulla-tech.io/3.0/mac/downloads/python_modules/idna-3.4-py3-none-any.whl \
-	 https://agents.medulla-tech.io/3.0/mac/downloads/python_modules/lmdb-2.3.0-cp311-cp311-macosx_11_0_arm64.whl \
-	 https://agents.medulla-tech.io/3.0/mac/downloads/python_modules/lxml-6.1.3-cp311-cp311-macosx_10_9_universal2.whl \
+	 https://agents.medulla-tech.io/3.0/mac/downloads/python_modules/bcrypt-5.1.0-cp39-abi3-macosx_11_0_arm64.whl \
+	 https://agents.medulla-tech.io/3.0/mac/downloads/python_modules/certifi-2026.11.20-py3-none-any.whl \
+	 https://agents.medulla-tech.io/3.0/mac/downloads/python_modules/cffi-2.1.1-cp314-cp314-macosx_11_0_arm64.whl \
+	 https://agents.medulla-tech.io/3.0/mac/downloads/python_modules/chardet-7.7.0-py3-none-any.whl \
+	 https://agents.medulla-tech.io/3.0/mac/downloads/python_modules/charset_normalizer-3.5.3-cp314-cp314-macosx_10_15_universal2.whl \
+	 https://agents.medulla-tech.io/3.0/mac/downloads/python_modules/configparser-7.3.0-py3-none-any.whl \
+	 https://agents.medulla-tech.io/3.0/mac/downloads/python_modules/croniter-7.0.0-py3-none-any.whl \
+	 https://agents.medulla-tech.io/3.0/mac/downloads/python_modules/cryptography-51.0.1-cp311-abi3-macosx_11_0_arm64.whl \
+	 https://agents.medulla-tech.io/3.0/mac/downloads/python_modules/ecdsa-0.19.2-py2.py3-none-any.whl \
+	 https://agents.medulla-tech.io/3.0/mac/downloads/python_modules/idna-3.22-py3-none-any.whl \
+	 https://agents.medulla-tech.io/3.0/mac/downloads/python_modules/invoke-3.0.3-py3-none-any.whl \
+	 https://agents.medulla-tech.io/3.0/mac/downloads/python_modules/lmdb-3.0.0-cp314-cp314-macosx_11_0_arm64.whl \
+	 https://agents.medulla-tech.io/3.0/mac/downloads/python_modules/lxml-6.2.1-cp314-cp314-macosx_10_15_universal2.whl \
 	 https://agents.medulla-tech.io/3.0/mac/downloads/python_modules/netaddr-1.3.0-py3-none-any.whl \
-	 https://agents.medulla-tech.io/3.0/mac/downloads/python_modules/netifaces_plus-0.12.5-cp311-cp311-macosx_11_0_arm64.whl \
-	 https://agents.medulla-tech.io/3.0/mac/downloads/python_modules/packaging-26.3-py3-none-any.whl \
-	 https://agents.medulla-tech.io/3.0/mac/downloads/python_modules/paramiko-3.1.0-py3-none-any.whl \
+	 https://agents.medulla-tech.io/3.0/mac/downloads/python_modules/netifaces_plus-0.12.5-cp314-cp314-macosx_11_0_arm64.whl \
+	 https://agents.medulla-tech.io/3.0/mac/downloads/python_modules/packaging-26.4-py3-none-any.whl \
+	 https://agents.medulla-tech.io/3.0/mac/downloads/python_modules/paramiko-5.1.0-py3-none-any.whl \
 	 https://agents.medulla-tech.io/3.0/mac/downloads/python_modules/pathlib-1.0.1-py3-none-any.whl \
-	 https://agents.medulla-tech.io/3.0/mac/downloads/python_modules/pillow-12.3.0-cp311-cp311-macosx_11_0_arm64.whl \
-	 https://agents.medulla-tech.io/3.0/mac/downloads/python_modules/posix_ipc-1.3.2-cp311-cp311-macosx_11_0_arm64.whl \
+	 https://agents.medulla-tech.io/3.0/mac/downloads/python_modules/pillow-13.0.0-cp314-cp314-macosx_11_0_arm64.whl \
 	 https://agents.medulla-tech.io/3.0/mac/downloads/python_modules/psutil-7.2.2-cp36-abi3-macosx_11_0_arm64.whl \
-	 https://agents.medulla-tech.io/3.0/mac/downloads/python_modules/pyasn1-0.6.4-py3-none-any.whl \
+	 https://agents.medulla-tech.io/3.0/mac/downloads/python_modules/pyasn1-0.6.5-py3-none-any.whl \
 	 https://agents.medulla-tech.io/3.0/mac/downloads/python_modules/pyasn1_modules-0.4.2-py3-none-any.whl \
-	 https://agents.medulla-tech.io/3.0/mac/downloads/python_modules/pycares-5.0.1-cp311-cp311-macosx_11_0_arm64.whl \
-	 https://agents.medulla-tech.io/3.0/mac/downloads/python_modules/pycparser-3.0-py3-none-any.whl \
-	 https://agents.medulla-tech.io/3.0/mac/downloads/python_modules/pycryptodome-3.23.0-cp37-abi3-macosx_10_9_universal2.whl \
-	 https://agents.medulla-tech.io/3.0/mac/downloads/python_modules/pycurl-7.48.0-cp311-cp311-macosx_11_0_arm64.whl \
-	 https://agents.medulla-tech.io/3.0/mac/downloads/python_modules/PyNaCl-1.5.0-cp36-abi3-macosx_10_10_universal2.whl \
-	 https://agents.medulla-tech.io/3.0/mac/downloads/python_modules/pyopenssl-26.4.0-py3-none-any.whl \
-	 https://agents.medulla-tech.io/3.0/mac/downloads/python_modules/python_dateutil-2.8.2-py2.py3-none-any.whl \
-	 https://agents.medulla-tech.io/3.0/mac/downloads/python_modules/pyyaml-6.0.3-cp311-cp311-macosx_11_0_arm64.whl \
-	 https://agents.medulla-tech.io/3.0/mac/downloads/python_modules/requests-2.28.2-py3-none-any.whl \
-	 https://agents.medulla-tech.io/3.0/mac/downloads/python_modules/six-1.16.0-py2.py3-none-any.whl \
-	 https://agents.medulla-tech.io/3.0/mac/downloads/python_modules/syncthing2-2.4.4-py3-none-any.whl \
+	 https://agents.medulla-tech.io/3.0/mac/downloads/python_modules/pycares-5.2.1-cp314-cp314-macosx_11_0_arm64.whl \
+	 https://agents.medulla-tech.io/3.0/mac/downloads/python_modules/pycparser-3.12-py3-none-any.whl \
+	 https://agents.medulla-tech.io/3.0/mac/downloads/python_modules/pycryptodome-4.8.0-cp39-abi3-macosx_10_9_universal2.whl \
+	 https://agents.medulla-tech.io/3.0/mac/downloads/python_modules/pycurl-7.49.1-cp314-cp314-macosx_11_0_arm64.whl \
+	 https://agents.medulla-tech.io/3.0/mac/downloads/python_modules/pynacl-1.6.2-cp38-abi3-macosx_10_10_universal2.whl \
+	 https://agents.medulla-tech.io/3.0/mac/downloads/python_modules/pyopenssl-26.5.1-py3-none-any.whl \
+	 https://agents.medulla-tech.io/3.0/mac/downloads/python_modules/python_dateutil-4.0.0-py3-none-any.whl \
+	 https://agents.medulla-tech.io/3.0/mac/downloads/python_modules/pyyaml-6.0.4-cp314-cp314-macosx_11_0_arm64.whl \
+	 https://agents.medulla-tech.io/3.0/mac/downloads/python_modules/requests-2.34.2-py3-none-any.whl \
+	 https://agents.medulla-tech.io/3.0/mac/downloads/python_modules/six-1.17.0-py2.py3-none-any.whl \
+	 https://agents.medulla-tech.io/3.0/mac/downloads/python_modules/setuptools-84.2.1-py3-none-any.whl \
+	 https://agents.medulla-tech.io/3.0/mac/downloads/python_modules/setuptools_rust-1.14.0-py3-none-any.whl \
+	 https://agents.medulla-tech.io/3.0/mac/downloads/python_modules/setuptools_scm-10.3.4-py3-none-any.whl \
+	 https://agents.medulla-tech.io/3.0/mac/downloads/python_modules/semantic_version-2.10.0-py2.py3-none-any.whl \
 	 https://agents.medulla-tech.io/3.0/mac/downloads/python_modules/typing_extensions-4.16.0-py3-none-any.whl \
-	 https://agents.medulla-tech.io/3.0/mac/downloads/python_modules/urllib3-1.26.20-py2.py3-none-any.whl \
-	 https://agents.medulla-tech.io/3.0/mac/downloads/python_modules/websockets-17.1-cp311-cp311-macosx_11_0_arm64.whl
+	 https://agents.medulla-tech.io/3.0/mac/downloads/python_modules/urllib3-2.8.0-py3-none-any.whl \
+	 https://agents.medulla-tech.io/3.0/mac/downloads/python_modules/wheel-0.48.0-py3-none-any.whl \
+	 https://agents.medulla-tech.io/3.0/mac/downloads/python_modules/tzdata-2026.6-py2.py3-none-any.whl \
+	 https://agents.medulla-tech.io/3.0/mac/downloads/python_modules/vcs_versioning-2.6.0-py3-none-any.whl
 	rm -frv $(DESTDIR)/tmp
 clean:
 	dh_testdir
