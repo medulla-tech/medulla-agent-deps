@@ -1,31 +1,9 @@
 # Linux downloads
-# Web assets
-var/lib/pulse2/clients/lin/downloads/bootstrap.js
-var/lib/pulse2/clients/lin/downloads/bootstrap.css
-var/lib/pulse2/clients/lin/downloads/jquery-3.5.1.js
-var/lib/pulse2/clients/lin/downloads/jquery-ui.css
-var/lib/pulse2/clients/lin/downloads/jquery-ui.js
-var/lib/pulse2/clients/lin/downloads/script.js
-var/lib/pulse2/clients/lin/downloads/style.css
-var/lib/pulse2/clients/lin/downloads/jquery.dataTables.css
-var/lib/pulse2/clients/lin/downloads/jquery.dataTables.js
-var/lib/pulse2/clients/lin/downloads/glyphicons-halflings-regular.woff
 # Packages
 var/lib/pulse2/clients/lin/downloads/UrBackup_Client_Linux_2.5.25.sh
 var/lib/pulse2/clients/lin/downloads/glpi-agent-1.20-linux-installer.pl
 
 # macOS downloads
-# Web assets
-var/lib/pulse2/clients/mac/downloads/bootstrap.js
-var/lib/pulse2/clients/mac/downloads/bootstrap.css
-var/lib/pulse2/clients/mac/downloads/jquery-3.5.1.js
-var/lib/pulse2/clients/mac/downloads/jquery-ui.css
-var/lib/pulse2/clients/mac/downloads/jquery-ui.js
-var/lib/pulse2/clients/mac/downloads/script.js
-var/lib/pulse2/clients/mac/downloads/style.css
-var/lib/pulse2/clients/mac/downloads/jquery.dataTables.css
-var/lib/pulse2/clients/mac/downloads/jquery.dataTables.js
-var/lib/pulse2/clients/mac/downloads/glyphicons-halflings-regular.woff
 # Packages
 var/lib/pulse2/clients/mac/downloads/python-3.11.9-macos11.pkg
 var/lib/pulse2/clients/mac/downloads/GLPI-Agent-1.20_arm64.pkg
@@ -72,17 +50,6 @@ var/lib/pulse2/clients/mac/downloads/python_modules/urllib3-1.26.20-py2.py3-none
 var/lib/pulse2/clients/mac/downloads/python_modules/websockets-17.1-cp311-cp311-macosx_11_0_arm64.whl
 
 # Windows downloads
-# Web assets
-var/lib/pulse2/clients/win/downloads/bootstrap.js
-var/lib/pulse2/clients/win/downloads/bootstrap.css
-var/lib/pulse2/clients/win/downloads/jquery-3.6.4.js
-var/lib/pulse2/clients/win/downloads/jquery-ui.css
-var/lib/pulse2/clients/win/downloads/jquery-ui.js
-var/lib/pulse2/clients/win/downloads/script.js
-var/lib/pulse2/clients/win/downloads/style.css
-var/lib/pulse2/clients/win/downloads/jquery.dataTables.css
-var/lib/pulse2/clients/win/downloads/jquery.dataTables.js
-var/lib/pulse2/clients/win/downloads/glyphicons-halflings-regular.woff
 # Windows downloads - AMD64
 var/lib/pulse2/clients/win/downloads/python-3.11.9-amd64.exe
 var/lib/pulse2/clients/win/downloads/libcurl4-8.0.1-1.tar.xz

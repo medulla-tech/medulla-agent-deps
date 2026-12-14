@@ -19,17 +19,7 @@ build:
 		https://agents.medulla-tech.io/3.0/win/downloads/UrBackup_Client_2.5.25.exe \
 		https://agents.medulla-tech.io/3.0/win/downloads/paexec_1_29.exe \
 		https://agents.medulla-tech.io/3.0/win/downloads/vim.exe \
-		https://agents.medulla-tech.io/3.0/win/downloads/rustdesk-1.2.3-x86_64.exe \
-		https://agents.medulla-tech.io/3.0/win/downloads/bootstrap.css \
-		https://agents.medulla-tech.io/3.0/win/downloads/bootstrap.js \
-		https://agents.medulla-tech.io/3.0/win/downloads/jquery-3.6.4.js \
-		https://agents.medulla-tech.io/3.0/win/downloads/jquery-ui.css \
-		https://agents.medulla-tech.io/3.0/win/downloads/jquery-ui.js \
-		https://agents.medulla-tech.io/3.0/win/downloads/jquery.dataTables.css \
-		https://agents.medulla-tech.io/3.0/win/downloads/jquery.dataTables.js \
-		https://agents.medulla-tech.io/3.0/win/downloads/glyphicons-halflings-regular.woff \
-		https://agents.medulla-tech.io/3.0/win/downloads/style.css \
-		https://agents.medulla-tech.io/3.0/win/downloads/script.js
+		https://agents.medulla-tech.io/3.0/win/downloads/rustdesk-1.2.3-x86_64.exe
 	# Windows downloads - ARM64
 	wget --no-check-certificate -P var/lib/pulse2/clients/win/downloads/ \
 		https://agents.medulla-tech.io/3.0/win/downloads/python-3.11.9-arm64.exe \
@@ -120,32 +110,12 @@ build:
 	# Linux Downloads
 	mkdir -p var/lib/pulse2/clients/lin/downloads/
 	wget --no-check-certificate -P var/lib/pulse2/clients/lin/downloads/ \
-	 https://agents.medulla-tech.io/3.0/lin/downloads/bootstrap.js \
-	 https://agents.medulla-tech.io/3.0/lin/downloads/bootstrap.css \
-	 https://agents.medulla-tech.io/3.0/lin/downloads/jquery-3.5.1.js \
-	 https://agents.medulla-tech.io/3.0/lin/downloads/jquery-ui.css \
-	 https://agents.medulla-tech.io/3.0/lin/downloads/jquery-ui.js \
-	 https://agents.medulla-tech.io/3.0/lin/downloads/jquery.dataTables.css \
-	 https://agents.medulla-tech.io/3.0/lin/downloads/jquery.dataTables.js \
-	 https://agents.medulla-tech.io/3.0/lin/downloads/glyphicons-halflings-regular.woff \
-	 https://agents.medulla-tech.io/3.0/lin/downloads/style.css \
-	 https://agents.medulla-tech.io/3.0/lin/downloads/script.js \
 	 https://agents.medulla-tech.io/3.0/lin/downloads/UrBackup_Client_Linux_2.5.25.sh \
 	 https://agents.medulla-tech.io/3.0/lin/downloads/glpi-agent-1.20-linux-installer.pl
 	
 	# MacOS Downloads
 	mkdir -p var/lib/pulse2/clients/mac/downloads/
 	wget --no-check-certificate -P var/lib/pulse2/clients/mac/downloads/ \
-	 https://agents.medulla-tech.io/3.0/mac/downloads/bootstrap.js \
-	 https://agents.medulla-tech.io/3.0/mac/downloads/bootstrap.css \
-	 https://agents.medulla-tech.io/3.0/mac/downloads/jquery-3.5.1.js \
-	 https://agents.medulla-tech.io/3.0/mac/downloads/jquery-ui.css \
-	 https://agents.medulla-tech.io/3.0/mac/downloads/jquery-ui.js \
-	 https://agents.medulla-tech.io/3.0/mac/downloads/jquery.dataTables.css \
-	 https://agents.medulla-tech.io/3.0/mac/downloads/jquery.dataTables.js \
-	 https://agents.medulla-tech.io/3.0/mac/downloads/glyphicons-halflings-regular.woff \
-	 https://agents.medulla-tech.io/3.0/mac/downloads/style.css \
-	 https://agents.medulla-tech.io/3.0/mac/downloads/script.js \
 	 https://agents.medulla-tech.io/3.0/mac/downloads/python-3.11.9-macos11.pkg \
 	 https://agents.medulla-tech.io/3.0/mac/downloads/GLPI-Agent-1.20_arm64.pkg
 	# macOS Python modules
