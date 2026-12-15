@@ -1,5 +1,5 @@
 #!/bin/bash
-# Download Python 3.14 installers and modules, and GLPI Agent installers.
+# Download Python 3.14 installers and modules, GLPI Agent, and TightVNC installers.
 # Usage: ./fetch-python314-files.sh [output_directory] (default: ./downloads)
 # Prerequisites: curl and python3 with pip.
 set -euo pipefail
@@ -200,6 +200,9 @@ for line in requirements.read_text().splitlines():
 PY
 }
 
+fetch_file "https://www.tightvnc.com/download/2.8.91/tightvnc-2.8.91-gpl-setup-64bit.msi" \
+    "$OUT/win/downloads/tightvnc-2.8.91-gpl-setup-64bit.msi" 1e62d0c6a61ea0cbe8427c1ed4a926e84c53b0da85bf97056bd2261a88ac8bf8
+    
 fetch_file "https://github.com/glpi-project/glpi-agent/releases/download/1.22/GLPI-Agent-1.22-x64.msi" \
     "$OUT/win/downloads/GLPI-Agent-1.22-x64.msi" d8c6dfdd2a6a7a59df0b84ae848300e7602c4bdf8c6cdc30edceefbc6844ba85
 fetch_file "https://github.com/glpi-project/glpi-agent/releases/download/1.22/glpi-agent-1.22-linux-installer.pl" \

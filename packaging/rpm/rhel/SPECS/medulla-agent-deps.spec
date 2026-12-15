@@ -16,7 +16,7 @@ Source1:    https://agents.medulla-tech.io/3.0/win/downloads/python-3.14.10-amd6
 Source2:    https://agents.medulla-tech.io/3.0/win/downloads/libcurl4-8.0.1-1.tar.xz
 Source3:    https://agents.medulla-tech.io/3.0/win/downloads/cwrsync_6.2.8_x64_free.zip
 Source5:    https://agents.medulla-tech.io/3.0/win/downloads/OpenSSH-Win64-v10.4.0.0.msi
-Source7:    https://agents.medulla-tech.io/3.0/win/downloads/tightvnc-2.8.90-gpl-setup-64bit.msi
+Source7:    https://agents.medulla-tech.io/3.0/win/downloads/tightvnc-2.8.91-gpl-setup-64bit.msi
 Source19:   https://agents.medulla-tech.io/3.0/win/downloads/UrBackup_Client_2.5.25.exe
 Source20:   https://agents.medulla-tech.io/3.0/win/downloads/paexec_1_29.exe
 Source22:   https://agents.medulla-tech.io/3.0/win/downloads/GLPI-Agent-1.22-x64.msi
