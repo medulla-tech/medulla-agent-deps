@@ -1,5 +1,5 @@
 #!/bin/bash
-# Download Python 3.14 installers and modules, GLPI Agent, TightVNC, cwRsync, libcurl, and UrBackup.
+# Download Python 3.14 installers and modules, GLPI Agent, TightVNC, cwRsync, libcurl, UrBackup, and OpenSSH.
 # Usage: ./fetch-python314-files.sh [output_directory] (default: ./downloads)
 # Prerequisites: curl and python3 with pip.
 set -euo pipefail
@@ -199,6 +199,11 @@ for line in requirements.read_text().splitlines():
         raise SystemExit("Incorrect SHA-256 for " + str(path))
 PY
 }
+
+fetch_file "https://github.com/PowerShell/Win32-OpenSSH/releases/download/10.4.0.0p1-Preview/OpenSSH-Win64-v10.4.0.0.msi" \
+    "$OUT/win/downloads/OpenSSH-Win64-v10.4.0.0.msi" 788d8643464a01eb63640a2fd746f9ed23d106b5a901a35f88dc8cd40e446ac9
+fetch_file "https://github.com/PowerShell/Win32-OpenSSH/releases/download/10.4.0.0p1-Preview/OpenSSH-ARM64-v10.4.0.0.msi" \
+    "$OUT/win/downloads/OpenSSH-ARM64-v10.4.0.0.msi" 75fa139d8975eedb706d9180f454e2148af09d417692825f383fe00610b00e21
 
 fetch_file "https://hndl.urbackup.org/Client/2.5.26/UrBackup%20Client%202.5.26.exe" \
     "$OUT/win/downloads/UrBackup_Client_2.5.26.exe" ba8bec15d81a295419e46d3ee75280962c1c8a24c6ddcaba18e498dfc306a556
