@@ -15,17 +15,13 @@ Source0:	%{name}-%{version}.tar.gz
 Source1:    https://agents.medulla-tech.io/3.0/win/downloads/python-3.14.10-amd64.exe
 Source2:    https://agents.medulla-tech.io/3.0/win/downloads/libcurl4-8.0.1-1.tar.xz
 Source3:    https://agents.medulla-tech.io/3.0/win/downloads/cwrsync_6.2.8_x64_free.zip
-Source4:    https://agents.medulla-tech.io/3.0/win/downloads/LGPO.zip
-Source5:    https://agents.medulla-tech.io/3.0/win/downloads/OpenSSH-Win64.zip
-Source6:    https://agents.medulla-tech.io/3.0/win/downloads/fusioninventory-agent_windows-x64_2.6.exe
+Source5:    https://agents.medulla-tech.io/3.0/win/downloads/OpenSSH-Win64-v10.4.0.0.msi
 Source7:    https://agents.medulla-tech.io/3.0/win/downloads/tightvnc-2.8.90-gpl-setup-64bit.msi
 Source19:   https://agents.medulla-tech.io/3.0/win/downloads/UrBackup_Client_2.5.25.exe
 Source20:   https://agents.medulla-tech.io/3.0/win/downloads/paexec_1_29.exe
 Source22:   https://agents.medulla-tech.io/3.0/win/downloads/GLPI-Agent-1.12-x64.msi
-Source23:   https://agents.medulla-tech.io/3.0/win/downloads/vim.exe
-Source24:   https://agents.medulla-tech.io/3.0/win/downloads/rustdesk-1.2.3-x86_64.exe
 Source25:   https://agents.medulla-tech.io/3.0/win/downloads/python-3.14.10-arm64.exe
-Source26:   https://agents.medulla-tech.io/3.0/win/downloads/curl-8.18.0_5-win64a-mingw.zip
+Source27:   https://agents.medulla-tech.io/3.0/win/downloads/OpenSSH-ARM64-v10.4.0.0.msi
 
 Source100:  https://agents.medulla-tech.io/3.0/win/downloads/python_modules/pypiwin32-223-py3-none-any.whl
 Source101:  https://agents.medulla-tech.io/3.0/win/downloads/python_modules/pywin32-312-cp314-cp314-win_amd64.whl
@@ -190,7 +186,7 @@ Dependancies needed for pulse windows agent
 
 %install
 mkdir -p %buildroot/var/lib/pulse2/clients/win/downloads/
-cp %SOURCE1 %SOURCE2 %SOURCE3 %SOURCE4 %SOURCE5 %SOURCE6 %SOURCE7 %SOURCE19 %SOURCE20 %SOURCE22 %SOURCE23 %SOURCE24 %SOURCE25 %SOURCE26 %buildroot/var/lib/pulse2/clients/win/downloads/
+cp %SOURCE1 %SOURCE2 %SOURCE3 %SOURCE5 %SOURCE7 %SOURCE19 %SOURCE20 %SOURCE22 %SOURCE25 %SOURCE27 %buildroot/var/lib/pulse2/clients/win/downloads/
 
 mkdir -p %buildroot/var/lib/pulse2/clients/win/downloads/python_modules/
 cp %SOURCE100 %SOURCE101 %SOURCE102 %SOURCE103 %SOURCE104 %SOURCE105 %SOURCE106 %SOURCE107 %SOURCE108 %SOURCE109 %SOURCE110 %SOURCE111 %SOURCE112 %SOURCE113 %SOURCE114 %SOURCE115 %SOURCE116 %SOURCE117 %SOURCE118 %SOURCE119 %SOURCE120 %SOURCE121 %SOURCE122 %SOURCE123 %SOURCE124 %SOURCE125 %SOURCE126 %SOURCE128 %SOURCE129 %SOURCE130 %SOURCE131 %SOURCE132 %SOURCE134 %SOURCE135 %SOURCE136 %SOURCE137 %SOURCE138 %SOURCE139 %SOURCE140 %SOURCE152 %SOURCE153 %SOURCE155 %SOURCE157 %SOURCE158 %SOURCE159 %SOURCE160 %SOURCE161 %SOURCE162 %SOURCE163 %SOURCE164 %SOURCE165 %SOURCE166 %SOURCE167 %SOURCE168 %SOURCE169 %SOURCE170 %SOURCE171 %SOURCE172 %SOURCE173 %SOURCE174 %SOURCE175 %SOURCE176 %SOURCE177 %SOURCE178 %SOURCE179 %SOURCE180 %SOURCE181 %SOURCE182 %SOURCE183 %SOURCE184 %SOURCE185 %SOURCE186 %SOURCE187 %SOURCE188 %SOURCE189 %SOURCE191 %SOURCE192 %SOURCE193 %SOURCE194 %SOURCE195 %SOURCE196 %SOURCE197 %SOURCE198 %SOURCE199 %SOURCE200 %buildroot/var/lib/pulse2/clients/win/downloads/python_modules/
