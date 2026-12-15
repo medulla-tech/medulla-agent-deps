@@ -1,5 +1,5 @@
 #!/bin/bash
-# Download Python 3.14 installers and modules, GLPI Agent, TightVNC, and cwRsync.
+# Download Python 3.14 installers and modules, GLPI Agent, TightVNC, cwRsync, and libcurl.
 # Usage: ./fetch-python314-files.sh [output_directory] (default: ./downloads)
 # Prerequisites: curl and python3 with pip.
 set -euo pipefail
@@ -199,6 +199,9 @@ for line in requirements.read_text().splitlines():
         raise SystemExit("Incorrect SHA-256 for " + str(path))
 PY
 }
+
+fetch_file "https://mirrors.kernel.org/sources.redhat.com/cygwin/x86_64/release/curl/libcurl4/libcurl4-8.24.0-1-x86_64.tar.xz" \
+    "$OUT/win/downloads/libcurl4-8.24.0-1-x86_64.tar.xz" 607e8e354a2d6f6c8f2f1d91e1de36dafdd23e60af3209c5f84a1c4340bfd007
 
 fetch_file "https://itefix.net/downloads/cwrsync/cwrsync_6.5.0_x64_free.zip" \
     "$OUT/win/downloads/cwrsync_6.5.0_x64_free.zip" 8dc20afec889908c05c2abaa21d37f3fcad3e7ea5f3f37e95b25e6178f6b983a
