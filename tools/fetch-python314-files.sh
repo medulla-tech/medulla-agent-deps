@@ -1,5 +1,5 @@
 #!/bin/bash
-# Download Python 3.14 installers and modules, GLPI Agent, and TightVNC installers.
+# Download Python 3.14 installers and modules, GLPI Agent, TightVNC, and cwRsync.
 # Usage: ./fetch-python314-files.sh [output_directory] (default: ./downloads)
 # Prerequisites: curl and python3 with pip.
 set -euo pipefail
@@ -199,6 +199,9 @@ for line in requirements.read_text().splitlines():
         raise SystemExit("Incorrect SHA-256 for " + str(path))
 PY
 }
+
+fetch_file "https://itefix.net/downloads/cwrsync/cwrsync_6.5.0_x64_free.zip" \
+    "$OUT/win/downloads/cwrsync_6.5.0_x64_free.zip" 8dc20afec889908c05c2abaa21d37f3fcad3e7ea5f3f37e95b25e6178f6b983a
 
 fetch_file "https://www.tightvnc.com/download/2.8.91/tightvnc-2.8.91-gpl-setup-64bit.msi" \
     "$OUT/win/downloads/tightvnc-2.8.91-gpl-setup-64bit.msi" 1e62d0c6a61ea0cbe8427c1ed4a926e84c53b0da85bf97056bd2261a88ac8bf8
