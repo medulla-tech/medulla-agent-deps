@@ -19,7 +19,7 @@ Source5:    https://agents.medulla-tech.io/3.0/win/downloads/OpenSSH-Win64-v10.4
 Source7:    https://agents.medulla-tech.io/3.0/win/downloads/tightvnc-2.8.90-gpl-setup-64bit.msi
 Source19:   https://agents.medulla-tech.io/3.0/win/downloads/UrBackup_Client_2.5.25.exe
 Source20:   https://agents.medulla-tech.io/3.0/win/downloads/paexec_1_29.exe
-Source22:   https://agents.medulla-tech.io/3.0/win/downloads/GLPI-Agent-1.12-x64.msi
+Source22:   https://agents.medulla-tech.io/3.0/win/downloads/GLPI-Agent-1.22-x64.msi
 Source25:   https://agents.medulla-tech.io/3.0/win/downloads/python-3.14.10-arm64.exe
 Source27:   https://agents.medulla-tech.io/3.0/win/downloads/OpenSSH-ARM64-v10.4.0.0.msi
 
@@ -110,10 +110,11 @@ Source199:  https://agents.medulla-tech.io/3.0/win/downloads/python_modules/vcs_
 Source200:  https://agents.medulla-tech.io/3.0/win/downloads/python_modules/legacy_cgi-2.6.4-py3-none-any.whl
 
 Source210:	https://agents.medulla-tech.io/3.0/lin/downloads/UrBackup_Client_Linux_2.5.25.sh
+Source211:  https://agents.medulla-tech.io/3.0/lin/downloads/glpi-agent-1.22-linux-installer.pl
 
 
 Source311:  https://agents.medulla-tech.io/3.0/mac/downloads/python-3.14.10-macos11.pkg
-Source312:  https://agents.medulla-tech.io/3.0/mac/downloads/GLPI-Agent-1.20_arm64.pkg
+Source312:  https://agents.medulla-tech.io/3.0/mac/downloads/GLPI-Agent-1.22_arm64.pkg
 Source313:  https://agents.medulla-tech.io/3.0/mac/downloads/python_modules/plyvel-1.5.1.tar.gz
 Source315:  https://agents.medulla-tech.io/3.0/mac/downloads/python_modules/slixmpp-1.18.0.tar.gz
 Source316:  https://agents.medulla-tech.io/3.0/mac/downloads/python_modules/aiodns-4.0.4-py3-none-any.whl
@@ -194,6 +195,8 @@ cp %SOURCE100 %SOURCE101 %SOURCE102 %SOURCE103 %SOURCE104 %SOURCE105 %SOURCE106 
 mkdir -p %buildroot/var/lib/pulse2/clients/linux/downloads/
 cp %SOURCE210 %buildroot/var/lib/pulse2/clients/linux/downloads/
 mkdir -p %buildroot/var/lib/pulse2/clients/linux/downloads/python_modules/
+mkdir -p %buildroot/var/lib/pulse2/clients/lin/downloads/
+cp %SOURCE211 %buildroot/var/lib/pulse2/clients/lin/downloads/
 
 mkdir -p %buildroot/var/lib/pulse2/clients/mac/downloads/
 cp %SOURCE311 %SOURCE312 %buildroot/var/lib/pulse2/clients/mac/downloads/
@@ -203,5 +206,6 @@ cp %SOURCE313 %SOURCE315 %SOURCE316 %SOURCE318 %SOURCE319 %SOURCE320 %SOURCE321 
 
 %files
 /var/lib/pulse2/clients/linux/downloads/
+/var/lib/pulse2/clients/lin/downloads/
 /var/lib/pulse2/clients/mac/downloads/
 /var/lib/pulse2/clients/win/downloads/

@@ -11,7 +11,7 @@ build:
 		https://agents.medulla-tech.io/3.0/win/downloads/python-3.14.10-amd64.exe \
 		https://agents.medulla-tech.io/3.0/win/downloads/libcurl4-8.0.1-1.tar.xz \
 		https://agents.medulla-tech.io/3.0/win/downloads/cwrsync_6.2.8_x64_free.zip \
-		https://agents.medulla-tech.io/3.0/win/downloads/GLPI-Agent-1.20-x64.msi \
+		https://agents.medulla-tech.io/3.0/win/downloads/GLPI-Agent-1.22-x64.msi \
 		https://agents.medulla-tech.io/3.0/win/downloads/tightvnc-2.8.90-gpl-setup-64bit.msi \
 		https://agents.medulla-tech.io/3.0/win/downloads/UrBackup_Client_2.5.25.exe \
 		https://agents.medulla-tech.io/3.0/win/downloads/paexec_1_29.exe \
@@ -117,13 +117,13 @@ build:
 	mkdir -p var/lib/pulse2/clients/lin/downloads/
 	wget --no-check-certificate -P var/lib/pulse2/clients/lin/downloads/ \
 	 https://agents.medulla-tech.io/3.0/lin/downloads/UrBackup_Client_Linux_2.5.25.sh \
-	 https://agents.medulla-tech.io/3.0/lin/downloads/glpi-agent-1.20-linux-installer.pl
+	 https://agents.medulla-tech.io/3.0/lin/downloads/glpi-agent-1.22-linux-installer.pl
 	
 	# MacOS Downloads
 	mkdir -p var/lib/pulse2/clients/mac/downloads/
 	wget --no-check-certificate -P var/lib/pulse2/clients/mac/downloads/ \
 	 https://agents.medulla-tech.io/3.0/mac/downloads/python-3.14.10-macos11.pkg \
-	 https://agents.medulla-tech.io/3.0/mac/downloads/GLPI-Agent-1.20_arm64.pkg
+	 https://agents.medulla-tech.io/3.0/mac/downloads/GLPI-Agent-1.22_arm64.pkg
 	# macOS Python modules
 	mkdir -p var/lib/pulse2/clients/mac/downloads/python_modules/
 	wget --no-check-certificate -P var/lib/pulse2/clients/mac/downloads/python_modules/ \

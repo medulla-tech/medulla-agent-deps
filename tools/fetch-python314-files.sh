@@ -1,11 +1,13 @@
 #!/bin/bash
-# Download Python 3.14 installers and modules for Windows and macOS.
+# Download Python 3.14 installers and modules, and GLPI Agent installers.
 # Usage: ./fetch-python314-files.sh [output_directory] (default: ./downloads)
 # Prerequisites: curl and python3 with pip.
 set -euo pipefail
 
 OUT="${1:-downloads}"
-mkdir -p "$OUT/python_modules"
+mkdir -p "$OUT/win/downloads/python_modules"
+mkdir -p "$OUT/mac/downloads/python_modules"
+mkdir -p "$OUT/lin/downloads"
 REQ="$(mktemp)"
 PART=""
 trap 'rm -f "$REQ"; if [ -n "$PART" ]; then rm -f "$PART"; fi' EXIT
@@ -38,6 +40,7 @@ fetch_file() {
 
 download_wheels() {
     local target="$1"
+    local dest_path="$2"
     cat > "$REQ" <<'COMMON'
 aiodns @ https://files.pythonhosted.org/packages/7f/70/72e4ab117425ccdc4d10bd523a94c1baa051a15586057d64a4c6888f9e3f/aiodns-4.0.4-py3-none-any.whl --hash=sha256:c24dd605bac70a1676ce503f967a98483ff163507198557d8e9db16267e6cfd2
 certifi @ https://files.pythonhosted.org/packages/6d/39/5eec3296860b94ac20bb8ed807725b88f6adfab3f343df592afd975f5f86/certifi-2026.11.20-py3-none-any.whl --hash=sha256:7422df25243767b9877031a2248cb14d09ddac9beee846f4cef3d5c9191d488f
@@ -117,7 +120,7 @@ websockets @ https://files.pythonhosted.org/packages/6d/85/2496a24de80c215b55a15
 AMD64
             python3 -m pip download --no-deps --require-hashes -r "$REQ" \
                 --only-binary=:all: --platform win_amd64 --python-version 3.14 \
-                --implementation cp --abi cp314 --abi none -d "$OUT/python_modules"
+                --implementation cp --abi cp314 --abi none -d "$dest_path/python_modules"
             ;;
         win_arm64)
             cat >> "$REQ" <<'ARM64'
@@ -144,7 +147,7 @@ websockets @ https://files.pythonhosted.org/packages/eb/27/9db924cb0dbf22eade78d
 ARM64
             python3 -m pip download --no-deps --require-hashes -r "$REQ" \
                 --only-binary=:all: --platform win_arm64 --python-version 3.14 \
-                --implementation cp --abi cp314 --abi none -d "$OUT/python_modules"
+                --implementation cp --abi cp314 --abi none -d "$dest_path/python_modules"
             ;;
         macos)
             cat >> "$REQ" <<'MACOS'
@@ -168,11 +171,11 @@ MACOS
             python3 -m pip download --no-deps --require-hashes -r "$REQ" \
                 --only-binary=:all: --platform macosx_11_0_arm64 \
                 --platform macosx_10_15_universal2 --python-version 3.14 \
-                --implementation cp --abi cp314 --abi none -d "$OUT/python_modules"
+                --implementation cp --abi cp314 --abi none -d "$dest_path/python_modules"
             ;;
     esac
 
-    python3 - "$REQ" "$OUT/python_modules" <<'PY'
+    python3 - "$REQ" "$dest_path/python_modules" <<'PY'
 import hashlib
 import pathlib
 import sys
@@ -197,18 +200,31 @@ for line in requirements.read_text().splitlines():
 PY
 }
 
-fetch_file "https://www.python.org/ftp/python/3.14.10/python-3.14.10-amd64.exe" \
-    "$OUT/python-3.14.10-amd64.exe" 92480239264744fe0386a1bd8275786fefa126e3129e56a68e22b52c73329965
-fetch_file "https://www.python.org/ftp/python/3.14.10/python-3.14.10-arm64.exe" \
-    "$OUT/python-3.14.10-arm64.exe" 5b9547e4edae2f6fb2fbfec5e26cf91b4ea191e3b07f7727d5a2c5c2cca93ed3
-fetch_file "https://www.python.org/ftp/python/3.14.10/python-3.14.10-macos11.pkg" \
-    "$OUT/python-3.14.10-macos11.pkg" 286c7018aa2730f6747ca433dccdc2b31be45f078a9ea0ffa44d5f06368fd2d7
-fetch_file "https://files.pythonhosted.org/packages/dc/05/45328ba05b9c055cf2430339da7274820a93691ad4e543c6842069a78422/slixmpp-1.18.0.tar.gz" \
-    "$OUT/python_modules/slixmpp-1.18.0.tar.gz" 070ba4976c1aba2aeb79fa58b3b5bf12bc114dc002c2cfbc0204baa62cccfdf1
-fetch_file "https://files.pythonhosted.org/packages/4b/b0/23f0cc21c943355fc5d49f1933e97812269d7a865daef5b9758b62902d46/plyvel-1.5.1.tar.gz" \
-    "$OUT/python_modules/plyvel-1.5.1.tar.gz" 3caf6009e4fc24fbf8712d3f5ef3da7e56495c26a488df2161218fc34e46019c
+fetch_file "https://github.com/glpi-project/glpi-agent/releases/download/1.22/GLPI-Agent-1.22-x64.msi" \
+    "$OUT/win/downloads/GLPI-Agent-1.22-x64.msi" d8c6dfdd2a6a7a59df0b84ae848300e7602c4bdf8c6cdc30edceefbc6844ba85
+fetch_file "https://github.com/glpi-project/glpi-agent/releases/download/1.22/glpi-agent-1.22-linux-installer.pl" \
+    "$OUT/lin/downloads/glpi-agent-1.22-linux-installer.pl" be0496e49869ce7429adb9923f31e7bfa6491291f55a192f03ccda82c8734ea2
+fetch_file "https://github.com/glpi-project/glpi-agent/releases/download/1.22/GLPI-Agent-1.22_arm64.pkg" \
+    "$OUT/mac/downloads/GLPI-Agent-1.22_arm64.pkg" 4c907927f06cb9b4b64fba908fa3697e9d601b861f99a7f893ca270be3257be0
 
-download_wheels win_amd64
-download_wheels win_arm64
-download_wheels macos
+fetch_file "https://www.python.org/ftp/python/3.14.10/python-3.14.10-amd64.exe" \
+    "$OUT/win/downloads/python-3.14.10-amd64.exe" 92480239264744fe0386a1bd8275786fefa126e3129e56a68e22b52c73329965
+fetch_file "https://www.python.org/ftp/python/3.14.10/python-3.14.10-arm64.exe" \
+    "$OUT/win/downloads/python-3.14.10-arm64.exe" 5b9547e4edae2f6fb2fbfec5e26cf91b4ea191e3b07f7727d5a2c5c2cca93ed3
+fetch_file "https://www.python.org/ftp/python/3.14.10/python-3.14.10-macos11.pkg" \
+    "$OUT/mac/downloads/python-3.14.10-macos11.pkg" 286c7018aa2730f6747ca433dccdc2b31be45f078a9ea0ffa44d5f06368fd2d7
+
+fetch_file "https://files.pythonhosted.org/packages/dc/05/45328ba05b9c055cf2430339da7274820a93691ad4e543c6842069a78422/slixmpp-1.18.0.tar.gz" \
+    "$OUT/win/downloads/python_modules/slixmpp-1.18.0.tar.gz" 070ba4976c1aba2aeb79fa58b3b5bf12bc114dc002c2cfbc0204baa62cccfdf1
+fetch_file "https://files.pythonhosted.org/packages/dc/05/45328ba05b9c055cf2430339da7274820a93691ad4e543c6842069a78422/slixmpp-1.18.0.tar.gz" \
+    "$OUT/mac/downloads/python_modules/slixmpp-1.18.0.tar.gz" 070ba4976c1aba2aeb79fa58b3b5bf12bc114dc002c2cfbc0204baa62cccfdf1
+
+fetch_file "https://files.pythonhosted.org/packages/4b/b0/23f0cc21c943355fc5d49f1933e97812269d7a865daef5b9758b62902d46/plyvel-1.5.1.tar.gz" \
+    "$OUT/win/downloads/python_modules/plyvel-1.5.1.tar.gz" 3caf6009e4fc24fbf8712d3f5ef3da7e56495c26a488df2161218fc34e46019c
+fetch_file "https://files.pythonhosted.org/packages/4b/b0/23f0cc21c943355fc5d49f1933e97812269d7a865daef5b9758b62902d46/plyvel-1.5.1.tar.gz" \
+    "$OUT/mac/downloads/python_modules/plyvel-1.5.1.tar.gz" 3caf6009e4fc24fbf8712d3f5ef3da7e56495c26a488df2161218fc34e46019c
+
+download_wheels win_amd64 $OUT/win/downloads
+download_wheels win_arm64 $OUT/win/downloads
+download_wheels macos $OUT/mac/downloads
 echo "Verified files downloaded to $OUT"
