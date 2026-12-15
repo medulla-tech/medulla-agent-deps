@@ -17,7 +17,7 @@ Source2:    https://agents.medulla-tech.io/3.0/win/downloads/libcurl4-8.24.0-1-x
 Source3:    https://agents.medulla-tech.io/3.0/win/downloads/cwrsync_6.5.0_x64_free.zip
 Source5:    https://agents.medulla-tech.io/3.0/win/downloads/OpenSSH-Win64-v10.4.0.0.msi
 Source7:    https://agents.medulla-tech.io/3.0/win/downloads/tightvnc-2.8.91-gpl-setup-64bit.msi
-Source19:   https://agents.medulla-tech.io/3.0/win/downloads/UrBackup_Client_2.5.25.exe
+Source19:   https://agents.medulla-tech.io/3.0/win/downloads/UrBackup_Client_2.5.26.exe
 Source20:   https://agents.medulla-tech.io/3.0/win/downloads/paexec_1_29.exe
 Source22:   https://agents.medulla-tech.io/3.0/win/downloads/GLPI-Agent-1.22-x64.msi
 Source25:   https://agents.medulla-tech.io/3.0/win/downloads/python-3.14.10-arm64.exe
@@ -109,7 +109,7 @@ Source198:  https://agents.medulla-tech.io/3.0/win/downloads/python_modules/tzda
 Source199:  https://agents.medulla-tech.io/3.0/win/downloads/python_modules/vcs_versioning-2.6.0-py3-none-any.whl
 Source200:  https://agents.medulla-tech.io/3.0/win/downloads/python_modules/legacy_cgi-2.6.4-py3-none-any.whl
 
-Source210:	https://agents.medulla-tech.io/3.0/lin/downloads/UrBackup_Client_Linux_2.5.25.sh
+Source210:	https://agents.medulla-tech.io/3.0/lin/downloads/UrBackup_Client_Linux_2.5.26.sh
 Source211:  https://agents.medulla-tech.io/3.0/lin/downloads/glpi-agent-1.22-linux-installer.pl
 
 
@@ -196,7 +196,7 @@ mkdir -p %buildroot/var/lib/pulse2/clients/linux/downloads/
 cp %SOURCE210 %buildroot/var/lib/pulse2/clients/linux/downloads/
 mkdir -p %buildroot/var/lib/pulse2/clients/linux/downloads/python_modules/
 mkdir -p %buildroot/var/lib/pulse2/clients/lin/downloads/
-cp %SOURCE211 %buildroot/var/lib/pulse2/clients/lin/downloads/
+cp %SOURCE210 %SOURCE211 %buildroot/var/lib/pulse2/clients/lin/downloads/
 
 mkdir -p %buildroot/var/lib/pulse2/clients/mac/downloads/
 cp %SOURCE311 %SOURCE312 %buildroot/var/lib/pulse2/clients/mac/downloads/
