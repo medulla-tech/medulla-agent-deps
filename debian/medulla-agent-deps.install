@@ -63,7 +63,6 @@ var/lib/pulse2/clients/win/downloads/OpenSSH-Win64-v10.4.0.0.msi
 var/lib/pulse2/clients/win/downloads/tightvnc-2.8.91-gpl-setup-64bit.msi
 var/lib/pulse2/clients/win/downloads/GLPI-Agent-1.22-x64.msi
 var/lib/pulse2/clients/win/downloads/UrBackup_Client_2.5.26.exe
-var/lib/pulse2/clients/win/downloads/paexec_1_29.exe
 # Windows downloads - ARM64
 var/lib/pulse2/clients/win/downloads/python-3.14.10-arm64.exe
 var/lib/pulse2/clients/win/downloads/OpenSSH-ARM64-v10.4.0.0.msi

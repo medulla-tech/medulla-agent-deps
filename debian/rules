@@ -14,7 +14,6 @@ build:
 		https://agents.medulla-tech.io/3.1/win/downloads/GLPI-Agent-1.22-x64.msi \
 		https://agents.medulla-tech.io/3.1/win/downloads/tightvnc-2.8.91-gpl-setup-64bit.msi \
 		https://agents.medulla-tech.io/3.1/win/downloads/UrBackup_Client_2.5.26.exe \
-		https://agents.medulla-tech.io/3.1/win/downloads/paexec_1_29.exe \
 		https://agents.medulla-tech.io/3.1/win/downloads/OpenSSH-Win64-v10.4.0.0.msi
 	# Windows downloads - ARM64
 	wget --no-check-certificate -P var/lib/pulse2/clients/win/downloads/ \

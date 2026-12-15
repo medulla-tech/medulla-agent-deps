@@ -18,7 +18,6 @@ Source3:    https://agents.medulla-tech.io/3.1/win/downloads/cwrsync_6.5.0_x64_f
 Source5:    https://agents.medulla-tech.io/3.1/win/downloads/OpenSSH-Win64-v10.4.0.0.msi
 Source7:    https://agents.medulla-tech.io/3.1/win/downloads/tightvnc-2.8.91-gpl-setup-64bit.msi
 Source19:   https://agents.medulla-tech.io/3.1/win/downloads/UrBackup_Client_2.5.26.exe
-Source20:   https://agents.medulla-tech.io/3.1/win/downloads/paexec_1_29.exe
 Source22:   https://agents.medulla-tech.io/3.1/win/downloads/GLPI-Agent-1.22-x64.msi
 Source25:   https://agents.medulla-tech.io/3.1/win/downloads/python-3.14.10-arm64.exe
 Source27:   https://agents.medulla-tech.io/3.1/win/downloads/OpenSSH-ARM64-v10.4.0.0.msi
@@ -187,7 +186,7 @@ Dependancies needed for pulse windows agent
 
 %install
 mkdir -p %buildroot/var/lib/pulse2/clients/win/downloads/
-cp %SOURCE1 %SOURCE2 %SOURCE3 %SOURCE5 %SOURCE7 %SOURCE19 %SOURCE20 %SOURCE22 %SOURCE25 %SOURCE27 %buildroot/var/lib/pulse2/clients/win/downloads/
+cp %SOURCE1 %SOURCE2 %SOURCE3 %SOURCE5 %SOURCE7 %SOURCE19 %SOURCE22 %SOURCE25 %SOURCE27 %buildroot/var/lib/pulse2/clients/win/downloads/
 
 mkdir -p %buildroot/var/lib/pulse2/clients/win/downloads/python_modules/
 cp %SOURCE100 %SOURCE101 %SOURCE102 %SOURCE103 %SOURCE104 %SOURCE105 %SOURCE106 %SOURCE107 %SOURCE108 %SOURCE109 %SOURCE110 %SOURCE111 %SOURCE112 %SOURCE113 %SOURCE114 %SOURCE115 %SOURCE116 %SOURCE117 %SOURCE118 %SOURCE119 %SOURCE120 %SOURCE121 %SOURCE122 %SOURCE123 %SOURCE124 %SOURCE125 %SOURCE126 %SOURCE128 %SOURCE129 %SOURCE130 %SOURCE131 %SOURCE132 %SOURCE134 %SOURCE135 %SOURCE136 %SOURCE137 %SOURCE138 %SOURCE139 %SOURCE140 %SOURCE152 %SOURCE153 %SOURCE155 %SOURCE157 %SOURCE158 %SOURCE159 %SOURCE160 %SOURCE161 %SOURCE162 %SOURCE163 %SOURCE164 %SOURCE165 %SOURCE166 %SOURCE167 %SOURCE168 %SOURCE169 %SOURCE170 %SOURCE171 %SOURCE172 %SOURCE173 %SOURCE174 %SOURCE175 %SOURCE176 %SOURCE177 %SOURCE178 %SOURCE179 %SOURCE180 %SOURCE181 %SOURCE182 %SOURCE183 %SOURCE184 %SOURCE185 %SOURCE186 %SOURCE187 %SOURCE188 %SOURCE189 %SOURCE191 %SOURCE192 %SOURCE193 %SOURCE194 %SOURCE195 %SOURCE196 %SOURCE197 %SOURCE198 %SOURCE199 %SOURCE200 %buildroot/var/lib/pulse2/clients/win/downloads/python_modules/
