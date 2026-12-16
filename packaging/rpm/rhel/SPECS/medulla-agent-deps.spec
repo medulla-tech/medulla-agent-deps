@@ -14,7 +14,7 @@ Release:        0.%git.1%{?dist}
 Source0:	%{name}-%{version}.tar.gz
 Source1:    https://agents.medulla-tech.io/3.1/win/downloads/python-3.14.10-amd64.exe
 Source2:    https://agents.medulla-tech.io/3.1/win/downloads/libcurl4-8.24.0-1-x86_64.tar.xz
-Source3:    https://agents.medulla-tech.io/3.1/win/downloads/cwrsync_6.5.0_x64_free.zip
+Source3:    https://agents.medulla-tech.io/3.1/win/downloads/cwrsync_6.2.8_x64_free.zip
 Source5:    https://agents.medulla-tech.io/3.1/win/downloads/OpenSSH-Win64-v10.4.0.0.msi
 Source7:    https://agents.medulla-tech.io/3.1/win/downloads/tightvnc-2.8.91-gpl-setup-64bit.msi
 Source19:   https://agents.medulla-tech.io/3.1/win/downloads/UrBackup_Client_2.5.26.exe

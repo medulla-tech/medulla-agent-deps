@@ -213,8 +213,8 @@ fetch_file "https://hndl.urbackup.org/Client/2.5.26/UrBackup%20Client%20Linux%20
 fetch_file "https://mirrors.kernel.org/sources.redhat.com/cygwin/x86_64/release/curl/libcurl4/libcurl4-8.24.0-1-x86_64.tar.xz" \
     "$OUT/win/downloads/libcurl4-8.24.0-1-x86_64.tar.xz" 607e8e354a2d6f6c8f2f1d91e1de36dafdd23e60af3209c5f84a1c4340bfd007
 
-fetch_file "https://itefix.net/downloads/cwrsync/cwrsync_6.5.0_x64_free.zip" \
-    "$OUT/win/downloads/cwrsync_6.5.0_x64_free.zip" 8dc20afec889908c05c2abaa21d37f3fcad3e7ea5f3f37e95b25e6178f6b983a
+fetch_file "https://itefix.net/downloads/cwrsync/cwrsync_6.2.8_x64_free.zip" \
+    "$OUT/win/downloads/cwrsync_6.2.8_x64_free.zip" 118a625efc42c4fd48e73c919e2ad179fd01c0df0e5e3070635c11a73e42de5d
 
 fetch_file "https://www.tightvnc.com/download/2.8.91/tightvnc-2.8.91-gpl-setup-64bit.msi" \
     "$OUT/win/downloads/tightvnc-2.8.91-gpl-setup-64bit.msi" 1e62d0c6a61ea0cbe8427c1ed4a926e84c53b0da85bf97056bd2261a88ac8bf8
