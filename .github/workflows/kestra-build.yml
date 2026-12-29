@@ -16,8 +16,13 @@ concurrency:
 
 jobs:
   build:
+    name: Debian ${{ matrix.distribution }}
     runs-on: [self-hosted, kestra]
     timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        distribution: [bookworm, trixie]
     env:
       KESTRA_URL: ${{ secrets.KESTRA_URL }}
       KESTRA_USER: ${{ secrets.KESTRA_USER }}
@@ -25,7 +30,7 @@ jobs:
       FLOW: medulla-agent-deps-build-debian
       BRANCH: ${{ inputs.branch || github.ref_name }}
       NAMESPACE: medulla
-      DISTRIBUTION: trixie
+      DISTRIBUTION: ${{ matrix.distribution }}
     steps:
       - name: Lancer le flow Kestra
         id: start
@@ -39,7 +44,7 @@ jobs:
           id=$(printf '%s' "${response}" | python3 -c 'import json,sys; print(json.load(sys.stdin)["id"])')
           echo "id=${id}" >> "${GITHUB_OUTPUT}"
           echo "Exécution ${id} : ${KESTRA_URL}/ui/main/executions/${NAMESPACE}/${FLOW}/${id}"
-          echo "Build Kestra : [${FLOW} sur ${BRANCH}](${KESTRA_URL}/ui/main/executions/${NAMESPACE}/${FLOW}/${id})" >> "${GITHUB_STEP_SUMMARY}"
+          echo "Build Kestra : [${FLOW} sur ${BRANCH} (${DISTRIBUTION})](${KESTRA_URL}/ui/main/executions/${NAMESPACE}/${FLOW}/${id})" >> "${GITHUB_STEP_SUMMARY}"
 
       - name: Attendre la fin du build
         env:
